@@ -1,0 +1,254 @@
+{
+ "template": "quiz",
+ "output": "naruto_quiz.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FF8C28",
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "intro_screen": {
+  "line1": "SIRF ASLI",
+  "line2": "NARUTO FANS",
+  "line3": "10/10 kar payenge!",
+  "emoji": "😤",
+  "rules": [
+   [
+    "📝",
+    "Apna score gino"
+   ],
+   [
+    "⏱️",
+    "Har sawaal pe 4 second"
+   ],
+   [
+    "🥷",
+    "End mein milega Ninja Rank"
+   ]
+  ]
+ },
+ "level_colors": {
+  "GENIN": "#46AAFF",
+  "CHUNIN": "#2EBF71",
+  "JONIN": "#FF8C28",
+  "KAGE": "#E24848"
+ },
+ "level_subtitles": {
+  "GENIN": "Warm-up round",
+  "CHUNIN": "Ab thoda mushkil...",
+  "JONIN": "Sirf true fans!",
+  "KAGE": "Kage level - best of luck!"
+ },
+ "countdown_seconds": 4,
+ "comment_prompt": "Comment karo: A, B, C ya D?",
+ "half_after": 5,
+ "half_screen": {
+  "title": "HALF TIME!",
+  "emoji": "🍥",
+  "sub": "5 mein se 5 sahi?",
+  "cta": "Comment: DATTEBAYO!"
+ },
+ "outro_screen": {
+  "title1": "TUMHARA",
+  "title2": "NINJA RANK",
+  "cta": "Apna score comment karo!",
+  "ranks": [
+   [
+    "0-3",
+    "Academy Student",
+    "📚"
+   ],
+   [
+    "4-5",
+    "Genin",
+    "🥉"
+   ],
+   [
+    "6-7",
+    "Chunin",
+    "🥈"
+   ],
+   [
+    "8-9",
+    "Jonin",
+    "🥇"
+   ],
+   [
+    "10",
+    "Hokage Level",
+    "👑"
+   ]
+  ]
+ },
+ "voice": {
+  "intro": "सिर्फ़ असली नारुतो फ़ैन्स ही दस में से दस कर पाएँगे! अपना स्कोर गिनते रहो, आख़िर में पता चलेगा आप कौन से लेवल के निंजा हो!",
+  "half": "आधे सवाल हो गए! अगर पाँच में से पाँच सही हैं, तो कमेंट में लिखो, दत्तेबायो!",
+  "outro": "तो आपका स्कोर कितना हुआ? कमेंट में अपना निंजा लेवल लिखो, और ऐसे और क्विज़ के लिए फ़ॉलो करो!"
+ },
+ "questions": [
+  {
+   "level": "GENIN",
+   "q": "Akatsuki mein Itachi ka partner kaun tha?",
+   "options": [
+    "Deidara",
+    "Kisame",
+    "Sasori",
+    "Kakuzu"
+   ],
+   "answer": 1,
+   "voice_q": "पहला सवाल, जेनिन लेवल। अकात्सुकी में इटाची का पार्टनर कौन था?",
+   "voice_a": "सही जवाब, किसामे!",
+   "sticker": "🔥",
+   "react": "Easy tha na?",
+   "face": "smile"
+  },
+  {
+   "level": "GENIN",
+   "q": "Forbidden Scroll se Naruto ne sabse pehle kaun sa jutsu seekha?",
+   "options": [
+    "Rasengan",
+    "Sexy Jutsu",
+    "Shadow Clone",
+    "Summoning"
+   ],
+   "answer": 2,
+   "voice_q": "दूसरा सवाल। फ़ॉरबिडन स्क्रॉल से नारुतो ने सबसे पहले कौन सा जुत्सु सीखा?",
+   "voice_a": "सही जवाब, शैडो क्लोन जुत्सु!",
+   "sticker": "🤯",
+   "react": "Pakka pata tha!",
+   "face": "laugh"
+  },
+  {
+   "level": "GENIN",
+   "q": "Kakashi ko Sharingan kisne diya tha?",
+   "options": [
+    "Itachi",
+    "Shisui",
+    "Rin",
+    "Obito"
+   ],
+   "answer": 3,
+   "voice_q": "तीसरा सवाल। काकाशी को शेयरिंगन किसने दिया था?",
+   "voice_a": "सही जवाब, ओबितो!",
+   "sticker": "💯",
+   "react": "Asli fan!",
+   "face": "surprised"
+  },
+  {
+   "level": "CHUNIN",
+   "q": "Jiraiya ki maut kiske haathon hui?",
+   "options": [
+    "Pain",
+    "Orochimaru",
+    "Kisame",
+    "Madara"
+   ],
+   "answer": 0,
+   "voice_q": "अब चूनिन लेवल! जिरैया की मौत किसके हाथों हुई?",
+   "voice_a": "सही जवाब, पेन!",
+   "sticker": "😱",
+   "react": "Ye tricky tha",
+   "face": "smile"
+  },
+  {
+   "level": "CHUNIN",
+   "q": "Naruto se pehle Kurama kiske andar seal tha?",
+   "options": [
+    "Mito",
+    "Tsunade",
+    "Kushina",
+    "Kurenai"
+   ],
+   "answer": 2,
+   "voice_q": "पाँचवाँ सवाल। नारुतो से पहले कुरामा किसके अंदर सील था?",
+   "voice_a": "सही जवाब, कुशिना, नारुतो की माँ!",
+   "sticker": "👏",
+   "react": "Score +1 kiya?",
+   "face": "surprised"
+  },
+  {
+   "level": "CHUNIN",
+   "q": "Neji ki maut kis war mein hui?",
+   "options": [
+    "3rd Ninja War",
+    "Pain ka attack",
+    "Chunin Exam",
+    "4th Ninja War"
+   ],
+   "answer": 3,
+   "voice_q": "छठा सवाल। नेजी की मौत किस वॉर में हुई?",
+   "voice_a": "सही जवाब, चौथी निंजा वॉर!",
+   "sticker": "🍜",
+   "react": "Wah ninja!",
+   "face": "laugh"
+  },
+  {
+   "level": "JONIN",
+   "q": "Might Guy ne Madara ke against kaun sa Gate khola?",
+   "options": [
+    "6th Gate",
+    "8th Gate",
+    "7th Gate",
+    "5th Gate"
+   ],
+   "answer": 1,
+   "voice_q": "अब जोनिन लेवल! माइट गाय ने मदारा के ख़िलाफ़ कौन सा गेट खोला?",
+   "voice_a": "सही जवाब, आठवाँ गेट, गेट ऑफ़ डेथ!",
+   "sticker": "😎",
+   "react": "Kitno ne galat kiya?",
+   "face": "surprised"
+  },
+  {
+   "level": "JONIN",
+   "q": "Zabuza ki talwar ka naam kya tha?",
+   "options": [
+    "Samehada",
+    "Hiramekarei",
+    "Kubikiribocho",
+    "Kiba"
+   ],
+   "answer": 2,
+   "voice_q": "आठवाँ सवाल। ज़ाबुज़ा की तलवार का नाम क्या था?",
+   "voice_a": "सही जवाब, कुबिकिरीबोचो!",
+   "sticker": "🥷",
+   "react": "Bohot hard tha!",
+   "face": "smile"
+  },
+  {
+   "level": "KAGE",
+   "q": "Shikamaru ka IQ kitna bataya gaya hai?",
+   "options": [
+    "150+",
+    "180+",
+    "200+",
+    "250+"
+   ],
+   "answer": 2,
+   "voice_q": "अब कागे लेवल! शिकामारू का आई क्यू कितना बताया गया है?",
+   "voice_a": "सही जवाब, दो सौ से ज़्यादा!",
+   "sticker": "⚡",
+   "react": "Big brain",
+   "face": "laugh"
+  },
+  {
+   "level": "KAGE",
+   "q": "Gaara ke chacha ka naam kya tha?",
+   "options": [
+    "Baki",
+    "Yashamaru",
+    "Rasa",
+    "Kankuro"
+   ],
+   "answer": 1,
+   "voice_q": "आख़िरी सवाल! गारा के चाचा का नाम क्या था?",
+   "voice_a": "सही जवाब, याशामारु!",
+   "sticker": "👑",
+   "react": "Legend ho tum!",
+   "face": "laugh"
+  }
+ ]
+}

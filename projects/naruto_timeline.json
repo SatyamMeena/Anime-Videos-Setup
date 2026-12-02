@@ -1,0 +1,105 @@
+{
+ "template": "timeline",
+ "orientation": "vertical",
+ "output": "naruto_timeline.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FF8C28",
+ "music_volume": 0.5,
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "intro_screen": {
+  "emoji": "📜",
+  "line1": "1 MINUTE MEIN",
+  "title": "Naruto ki poori timeline",
+  "sub": "Shuru se end tak"
+ },
+ "outro_screen": {
+  "title": "Kaunsa era sabse best tha?",
+  "cta": "Comment karo!"
+ },
+ "voice": {
+  "intro": "नारुतो की पूरी टाइमलाइन, सिर्फ़ एक मिनट में।",
+  "outro": "तुम्हें कौनसा दौर सबसे अच्छा लगा? कमेंट में बताओ!"
+ },
+ "events": [
+  {
+   "year": "1000+ saal pehle",
+   "title": "Chakra ka janam",
+   "emoji": "🌳",
+   "caption": "Kaguya ne God Tree ka fruit khaya aur chakra paaya",
+   "voice": "हज़ार साल से भी पहले, कागुया ने गॉड ट्री का फल खाया, और चक्र पाया।",
+   "face": "surprised"
+  },
+  {
+   "year": "Sage ka daur",
+   "title": "Ninshu ki shuruaat",
+   "emoji": "🧘",
+   "caption": "Sage of Six Paths ne logon ko jodne ke liye Ninshu sikhaya",
+   "voice": "सेज ऑफ़ सिक्स पाथ्स ने लोगों को जोड़ने के लिए निन्शू सिखाया।"
+  },
+  {
+   "year": "Warring States",
+   "title": "Clans ki ladai",
+   "emoji": "⚔️",
+   "caption": "Senju aur Uchiha saalon tak ek doosre se lade",
+   "voice": "सेंजू और उचिहा, सालों तक एक दूसरे से लड़ते रहे।",
+   "face": "angry"
+  },
+  {
+   "year": "Konoha bana",
+   "title": "Hashirama aur Madara",
+   "emoji": "🍃",
+   "caption": "Hashirama aur Madara ne milkar Leaf Village banaya",
+   "voice": "हाशिरामा और मदारा ने मिलकर लीफ़ विलेज बनाया।",
+   "face": "smile"
+  },
+  {
+   "year": "War 1",
+   "badge": "1 WAR",
+   "title": "Pehli Great Ninja War",
+   "emoji": "🔥",
+   "caption": "Gaon ban gaye, par taakat ke liye pehli great war shuru hui",
+   "voice": "गाँव तो बन गए, पर ताक़त के लिए पहली ग्रेट निंजा वॉर शुरू हो गई।"
+  },
+  {
+   "year": "War 2",
+   "badge": "2 WAR",
+   "title": "Doosri Great Ninja War",
+   "emoji": "🌧️",
+   "caption": "Doosri war mein Jiraiya, Tsunade aur Orochimaru Sannin bane",
+   "voice": "दूसरी वॉर में जिरैया, सुनादे और ओरोचिमारू, सनिन बने।"
+  },
+  {
+   "year": "War 3",
+   "badge": "3 WAR",
+   "title": "Teesri Great Ninja War",
+   "emoji": "⚡",
+   "caption": "Teesri war mein Minato Yellow Flash ke naam se famous hua",
+   "voice": "तीसरी वॉर में मिनाटो, येलो फ़्लैश के नाम से मशहूर हुआ।",
+   "face": "surprised"
+  },
+  {
+   "year": "Naruto ka janam",
+   "title": "Nine Tails ka hamla",
+   "emoji": "🦊",
+   "caption": "Naruto paida hua aur usi raat Nine Tails ne Konoha par hamla kiya",
+   "voice": "नारुतो पैदा हुआ, और उसी रात नाइन टेल्स ने कोनोहा पर हमला किया।",
+   "face": "sad"
+  },
+  {
+   "year": "War 4",
+   "badge": "4 WAR",
+   "title": "Chauthi Great Ninja War",
+   "emoji": "🌕",
+   "caption": "Saare gaon ek saath lade aur Naruto hero ban gaya",
+   "voice": "सारे गाँव एक साथ लड़े, और नारुतो हीरो बन गया।",
+   "face": "laugh"
+  }
+ ]
+}

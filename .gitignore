@@ -1,0 +1,31 @@
+# Python / installed software
+.venv/
+__pycache__/
+*.pyc
+
+# AI models and caches (downloaded automatically on first use)
+models/
+cache/
+
+# Everything the studio generates
+output/
+projects/*_voice/
+projects/*_images/
+projects/_backup/
+projects/queue/*.json
+projects/queue/CHECKLIST.txt
+*.log
+
+# Personal / local files: add your own (see README "First-time setup")
+studio_config.json
+assets/avatar/*.png
+assets/avatar/*.jpg
+assets/voice/*.wav
+assets/backgrounds/*
+!assets/backgrounds/README.txt
+assets/music/**/*.mp3
+assets/music/**/*.wav
+assets/music/**/*.m4a
+assets/music/**/*.ogg
+assets/music/**/*.flac
+voice_app/outputs/

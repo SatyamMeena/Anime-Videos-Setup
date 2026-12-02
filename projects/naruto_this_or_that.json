@@ -1,0 +1,127 @@
+{
+ "template": "thisorthat",
+ "orientation": "vertical",
+ "output": "naruto_this_or_that.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FFB020",
+ "music_volume": 0.6,
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "countdown_seconds": 3,
+ "vote_prompt": "Comment karo: A ya B?",
+ "pick_label": "MERA PICK",
+ "top_label": "THIS or THAT",
+ "intro_screen": {
+  "line1": "THIS",
+  "line2": "THAT",
+  "line3": "NARUTO EDITION",
+  "line4": "Har round mein A ya B chuno!"
+ },
+ "outro_screen": {
+  "title1": "TUMHARE",
+  "title2": "KITNE SAME THE?",
+  "cta": "Comment karo apne picks!"
+ },
+ "voice": {
+  "intro": "आज का गेम, दिस ऑर दैट! हर राउंड में ए या बी चुनो, और कमेंट करो।",
+  "outro": "तुम्हारे कितने जवाब मेरे जैसे थे? कमेंट में लिखो!"
+ },
+ "pairs": [
+  {
+   "q": "Best friend kaun chahiye?",
+   "a": {
+    "label": "Naruto",
+    "emoji": "🍥",
+    "image": ""
+   },
+   "b": {
+    "label": "Sasuke",
+    "emoji": "⚡",
+    "image": ""
+   },
+   "pick": "a",
+   "voice_q": "पहला राउंड। बेस्ट फ़्रेंड किसे चुनोगे, नारुतो या सासुके?",
+   "voice_pick": "मेरा पिक, नारुतो! वो कभी हार नहीं मानता।",
+   "sticker": "🔥",
+   "face": "smile"
+  },
+  {
+   "q": "Zindagi bhar ek hi khana?",
+   "a": {
+    "label": "Ramen",
+    "emoji": "🍜",
+    "image": ""
+   },
+   "b": {
+    "label": "Biryani",
+    "emoji": "🍛",
+    "image": ""
+   },
+   "pick": "b",
+   "voice_q": "दूसरा राउंड। ज़िंदगी भर एक ही खाना, रामेन या बिरयानी?",
+   "voice_pick": "मेरा पिक, बिरयानी! सॉरी नारुतो।",
+   "sticker": "😋",
+   "face": "laugh"
+  },
+  {
+   "q": "Kaunsa jutsu seekhoge?",
+   "a": {
+    "label": "Rasengan",
+    "emoji": "🌀",
+    "image": ""
+   },
+   "b": {
+    "label": "Chidori",
+    "emoji": "⚡",
+    "image": ""
+   },
+   "pick": "a",
+   "voice_q": "तीसरा राउंड। कौन सा जुत्सु सीखोगे, रासेंगन या चिडोरी?",
+   "voice_pick": "मेरा पिक, रासेंगन!",
+   "sticker": "💥",
+   "face": "surprised"
+  },
+  {
+   "q": "Sensei kaun chahiye?",
+   "a": {
+    "label": "Kakashi",
+    "emoji": "😷",
+    "image": ""
+   },
+   "b": {
+    "label": "Jiraiya",
+    "emoji": "🐸",
+    "image": ""
+   },
+   "pick": "a",
+   "voice_q": "चौथा राउंड। सेंसेई किसे चुनोगे, काकाशी या जिरैया?",
+   "voice_pick": "मेरा पिक, काकाशी सेंसेई!",
+   "sticker": "😎",
+   "face": "smile"
+  },
+  {
+   "q": "Kaunsi team join karoge?",
+   "a": {
+    "label": "Akatsuki",
+    "emoji": "☁️",
+    "image": ""
+   },
+   "b": {
+    "label": "Konoha",
+    "emoji": "🍃",
+    "image": ""
+   },
+   "pick": "b",
+   "voice_q": "आख़िरी राउंड। कौन सी टीम जॉइन करोगे, अकात्सुकी या कोनोहा?",
+   "voice_pick": "मेरा पिक, कोनोहा! दत्तेबायो!",
+   "sticker": "👑",
+   "face": "laugh"
+  }
+ ]
+}

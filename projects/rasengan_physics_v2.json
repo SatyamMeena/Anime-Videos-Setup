@@ -1,0 +1,139 @@
+{
+ "template": "explainer",
+ "orientation": "vertical",
+ "output": "rasengan_physics_v2.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#3FB6FF",
+ "music_volume": 0.5,
+ "motion": "parallax",
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "forge": {
+  "negative": "(worst quality, low quality:1.4), bad anatomy, bad hands, extra fingers, blurry, watermark, text, signature, (mask:1.4), face mask, covered mouth"
+ },
+ "intro_screen": {
+  "emoji": "🌀",
+  "line1": "ANIME PHYSICS",
+  "title": "Kya Rasengan asli mein ban sakta hai?",
+  "sub": "Science se samjhte hain"
+ },
+ "outro_screen": {
+  "title": "Agla anime physics kaunsa? Batao!",
+  "cta": "Follow karo!"
+ },
+ "voice": {
+  "intro": "क्या रासेंगन असली ज़िंदगी में बन सकता है? चलो साइंस से समझते हैं।",
+  "outro": "अगला एनीमे फ़िज़िक्स वीडियो किस पर चाहिए? कमेंट में बताओ!"
+ },
+ "steps": [
+  {
+   "label": "ANIME MEIN",
+   "emoji": "🌀",
+   "caption": "Anime mein Rasengan matlab chakra ko kai dishaon mein ghuma kar ek ball mein band karna",
+   "voice": "एनीमे में, रासेंगन का मतलब है, चक्रा को कई दिशाओं में तेज़ी से घुमाकर, एक गेंद में बंद करना।",
+   "card": {
+    "title": "KYA HAI YE?",
+    "value": "GHOOMTA CHAKRA"
+   },
+   "image_prompt": "1boy, solo, teenage boy, spiky blonde hair, blue eyes, whisker marks on cheeks, orange jacket, (face visible:1.3), mouth visible, smiling confidently, right arm stretched forward, palm up, (glowing blue ball of spinning wind floating above his palm:1.4), swirling energy, dramatic lighting, upper body",
+   "image_negative": "(mask:1.6), (face mask:1.6), (mouth mask:1.6), (covered mouth:1.5), ninja mask"
+  },
+  {
+   "label": "SCIENCE",
+   "emoji": "🌪️",
+   "caption": "Asli duniya mein chakra nahi, toh hawa ko tornado jitna tez ghumana padega",
+   "voice": "असली दुनिया में चक्रा नहीं है, तो हवा को घुमाना पड़ेगा, वो भी टॉरनेडो जितना तेज़।",
+   "counter": {
+    "from": 0,
+    "to": 480,
+    "suffix": "",
+    "label": "km/h tak"
+   },
+   "face": "surprised",
+   "image_prompt": "(huge tornado:1.5), (funnel cloud touching the ground:1.4), twister, dark storm clouds, debris flying, wide open green fields, dramatic sky, epic, wide shot, no humans"
+  },
+  {
+   "label": "COMPARE",
+   "caption": "Sabse tez tornado ki hawa lagbhag 480 km/h mapi gayi, pankhe se 48 guna tez",
+   "voice": "सबसे तेज़ टॉरनेडो की हवा, लगभग चार सौ अस्सी किलोमीटर प्रति घंटा मापी गई है। पंखे से अड़तालीस गुना तेज़।",
+   "bars": [
+    {
+     "label": "Pankha",
+     "value": 10,
+     "suffix": " km/h"
+    },
+    {
+     "label": "Aandhi",
+     "value": 100,
+     "suffix": " km/h"
+    },
+    {
+     "label": "Cyclone",
+     "value": 250,
+     "suffix": " km/h"
+    },
+    {
+     "label": "Tornado",
+     "value": 480,
+     "suffix": " km/h"
+    }
+   ]
+  },
+  {
+   "label": "PROBLEM",
+   "emoji": "💨",
+   "caption": "Par ghoomti hawa bahar bhaagti hai, aur bina deewar ke ball pal bhar mein bikhar jaati hai",
+   "voice": "पर ऐसी घूमती हवा बाहर की तरफ़ भागती है, और बिना दीवार के, गेंद पल भर में बिखर जाती है।",
+   "card": {
+    "title": "PROBLEM",
+    "value": "KOI DEEWAR NAHI"
+   },
+   "face": "thinking",
+   "image_prompt": "strong swirling wind breaking apart, dry leaves and dust spiraling outward in all directions, empty japanese street, cloudy day, motion, no humans"
+  },
+  {
+   "label": "ASLI MEIN",
+   "emoji": "⭕",
+   "caption": "Phir bhi ghoomti hawa ka ek asli shape hai: smoke ring, jo bina deewar ke tikti hai",
+   "voice": "फिर भी, घूमती हवा का एक असली आकार होता है, स्मोक रिंग। ये बिना दीवार के अपना आकार बनाए रखती है, ज्वालामुखी भी ऐसे रिंग छोड़ते हैं।",
+   "card": {
+    "title": "ASLI ZINDAGI MEIN",
+    "value": "SMOKE RING"
+   },
+   "face": "smile",
+   "image": "rasengan_physics_v2_images/steps05_7154fa3c.png"
+  },
+  {
+   "label": "ENERGY",
+   "emoji": "🧲",
+   "caption": "Energy ki ball rokne ke liye scientists bade magnets use karte hain, ITER reactor 23,000 tonne ka hai",
+   "voice": "और एनर्जी की गेंद रोकने के लिए, वैज्ञानिक बहुत बड़े मैग्नेट इस्तेमाल करते हैं। फ़्यूज़न रिएक्टर आइटर का वज़न तेईस हज़ार टन है।",
+   "counter": {
+    "from": 0,
+    "to": 23,
+    "suffix": "K",
+    "label": "tonne"
+   },
+   "face": "surprised",
+   "image_prompt": "giant futuristic fusion reactor hall, huge metal donut-shaped machine, glowing purple plasma ring inside, tiny scientists in white coats standing below, sci-fi, detailed, wide shot"
+  },
+  {
+   "label": "RESULT",
+   "emoji": "📦",
+   "caption": "Toh haath mein Rasengan abhi nahi, par gatte ke dibbe se hawa ka gola ghar pe bana sakte ho!",
+   "voice": "तो हाथ में रासेंगन, अभी मुमकिन नहीं। पर एक गत्ते के डिब्बे से, तुम घर पर हवा का गोला ज़रूर बना सकते हो!",
+   "card": {
+    "title": "VERDICT",
+    "value": "ABHI NAHI"
+   },
+   "face": "laugh",
+   "image_prompt": "little boy tapping the side of a cardboard box with a round hole, a white smoke ring shooting out of the hole toward a stack of paper cups, living room, fun, smiling, (face visible:1.2)"
+  }
+ ]
+}

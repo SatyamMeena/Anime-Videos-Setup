@@ -1,0 +1,147 @@
+{
+ "template": "explainer",
+ "orientation": "vertical",
+ "output": "rasengan_physics_v2_en.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#3FB6FF",
+ "music_volume": 0.5,
+ "motion": "parallax",
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "en",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_en_1.wav"
+ },
+ "forge": {
+  "negative": "(worst quality, low quality:1.4), bad anatomy, bad hands, extra fingers, blurry, watermark, text, signature, (mask:1.4), face mask, covered mouth"
+ },
+ "intro_screen": {
+  "emoji": "🌀",
+  "line1": "ANIME PHYSICS",
+  "title": "Can the Rasengan be real?",
+  "sub": "Let's ask science"
+ },
+ "outro_screen": {
+  "title": "Which anime physics next? Tell me!",
+  "cta": "Follow!"
+ },
+ "voice": {
+  "intro": "Can the Rasengan exist in real life? Let's find out with science.",
+  "outro": "Which anime physics video do you want next? Tell me in the comments!"
+ },
+ "steps": [
+  {
+   "label": "IN ANIME",
+   "emoji": "🌀",
+   "caption": "In the anime, the Rasengan is chakra spun in many directions and locked into a ball",
+   "voice": "In the anime, the Rasengan is chakra spun really fast in many directions, and locked into a ball.",
+   "card": {
+    "title": "WHAT IS IT?",
+    "value": "SPINNING CHAKRA"
+   },
+   "image_negative": "(mask:1.6), (face mask:1.6), (mouth mask:1.6), (covered mouth:1.5), ninja mask",
+   "image": "d:\\Learning\\YT\\SatyamVideoStudio\\projects\\rasengan_physics_v2_images\\steps01_8be13d20.png"
+  },
+  {
+   "label": "SCIENCE",
+   "emoji": "🌪️",
+   "caption": "There's no chakra in real life, so you'd have to spin air as fast as a tornado",
+   "voice": "There's no chakra in real life, so you'd have to spin air, as fast as a tornado.",
+   "counter": {
+    "from": 0,
+    "to": 480,
+    "suffix": "",
+    "label": "km/h"
+   },
+   "face": "surprised",
+   "image": "d:\\Learning\\YT\\SatyamVideoStudio\\projects\\rasengan_physics_v2_images\\steps02_c0638c0e.png"
+  },
+  {
+   "label": "COMPARE",
+   "caption": "The fastest tornado winds ever measured hit about 480 km/h, 48 times a fan",
+   "voice": "The fastest tornado winds ever measured hit about four hundred eighty kilometers per hour. That is forty-eight times faster than a fan.",
+   "bars": [
+    {
+     "label": "Fan",
+     "value": 10,
+     "suffix": " km/h"
+    },
+    {
+     "label": "Storm",
+     "value": 100,
+     "suffix": " km/h"
+    },
+    {
+     "label": "Cyclone",
+     "value": 250,
+     "suffix": " km/h"
+    },
+    {
+     "label": "Tornado",
+     "value": 480,
+     "suffix": " km/h"
+    }
+   ]
+  },
+  {
+   "label": "PROBLEM",
+   "emoji": "💨",
+   "caption": "But spinning air flies outward, and without a wall the ball breaks apart instantly",
+   "voice": "But spinning air flies outward, and without a wall, the ball breaks apart in an instant.",
+   "card": {
+    "title": "PROBLEM",
+    "value": "NO WALL"
+   },
+   "face": "thinking",
+   "image": "d:\\Learning\\YT\\SatyamVideoStudio\\projects\\rasengan_physics_v2_images\\steps04_8b2b6fef.png"
+  },
+  {
+   "label": "IN REAL LIFE",
+   "emoji": "⭕",
+   "caption": "Spinning air does have one real shape: a smoke ring, which holds itself together",
+   "voice": "Still, spinning air does have one real shape: the smoke ring. It holds its shape without any wall, and volcanoes blow rings like this too.",
+   "card": {
+    "title": "IN REAL LIFE",
+    "value": "SMOKE RING"
+   },
+   "face": "smile",
+   "image": "rasengan_physics_v2_images/steps05_7154fa3c.png"
+  },
+  {
+   "label": "ENERGY",
+   "emoji": "🧲",
+   "caption": "Holding a ball of energy takes giant magnets: the ITER reactor weighs 23,000 tonnes",
+   "voice": "And to hold a ball of energy, scientists use giant magnets. The ITER fusion reactor weighs twenty-three thousand tonnes.",
+   "counter": {
+    "from": 0,
+    "to": 23,
+    "suffix": "K",
+    "label": "tonnes"
+   },
+   "face": "surprised",
+   "image": "d:\\Learning\\YT\\SatyamVideoStudio\\projects\\rasengan_physics_v2_images\\steps06_2b2346a5.png"
+  },
+  {
+   "label": "RESULT",
+   "emoji": "📦",
+   "caption": "So no Rasengan in your hand yet, but a cardboard box can shoot an air ring at home!",
+   "voice": "So a Rasengan in your hand? Not yet. But with a cardboard box, you can shoot a ball of air at home!",
+   "card": {
+    "title": "VERDICT",
+    "value": "NOT YET"
+   },
+   "face": "laugh",
+   "image": "d:\\Learning\\YT\\SatyamVideoStudio\\projects\\rasengan_physics_v2_images\\steps07_ed780676.png"
+  }
+ ],
+ "thumbnail": {
+  "text": "IS RASENGAN REAL?",
+  "highlight": [
+   "RASENGAN"
+  ],
+  "face": "surprised",
+  "scene": 0
+ }
+}

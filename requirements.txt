@@ -1,0 +1,6 @@
+numpy>=1.26
+pillow>=10.3
+opencv-python>=4.9
+requests>=2.31
+onnxruntime>=1.18
+faster-whisper>=1.1

@@ -1,0 +1,11 @@
+{
+ "forge_dir": "..\\forge-neo",
+ "forge_args": "--uv-local-cache --api",
+ "voice_app": "voice_app\\voice_ui.py",
+ "voice_python": "python",
+ "url": "http://127.0.0.1:7860",
+ "start_timeout_min": 20,
+ "deliver_dir": "",
+ "tvdb_apikey": "",
+ "tvdb_pin": ""
+}

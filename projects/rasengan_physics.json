@@ -1,0 +1,111 @@
+{
+ "template": "explainer",
+ "orientation": "vertical",
+ "output": "rasengan_physics.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#3FB6FF",
+ "music_volume": 0.5,
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "intro_screen": {
+  "emoji": "🌀",
+  "line1": "ANIME PHYSICS",
+  "title": "Kya Rasengan asli mein ban sakta hai?",
+  "sub": "Science se samjhte hain"
+ },
+ "outro_screen": {
+  "title": "Agla anime physics kaunsa? Batao!",
+  "cta": "Follow karo!"
+ },
+ "voice": {
+  "intro": "क्या रासेंगन असली ज़िंदगी में बन सकता है? चलो साइंस से समझते हैं।",
+  "outro": "अगला एनीमे फ़िज़िक्स वीडियो किस पर चाहिए? कमेंट में बताओ!"
+ },
+ "steps": [
+  {
+   "label": "STEP 1",
+   "emoji": "🌀",
+   "fx": "ripple",
+   "caption": "Rasengan matlab haath mein ghoomti hui hawa ki ball",
+   "voice": "रासेंगन मतलब हाथ में घूमती हुई हवा की गेंद।",
+   "card": {
+    "title": "KYA HAI YE?",
+    "value": "GHOOMTI HAWA"
+   }
+  },
+  {
+   "label": "STEP 2",
+   "emoji": "🌪️",
+   "fx": "speed",
+   "caption": "Hawa ko itna tez ghumana padega jitna ek tornado ghoomta hai",
+   "voice": "हवा को उतना तेज़ घुमाना पड़ेगा, जितना एक टॉरनेडो घूमता है।",
+   "counter": {
+    "from": 0,
+    "to": 300,
+    "suffix": "",
+    "label": "km/h speed"
+   },
+   "face": "surprised"
+  },
+  {
+   "label": "STEP 3",
+   "emoji": "✋",
+   "fx": "glow",
+   "caption": "Par hawa ko bina deewar ke ek ball mein rokna almost impossible hai",
+   "voice": "पर हवा को बिना दीवार के एक गेंद में रोकना, लगभग नामुमकिन है।",
+   "card": {
+    "title": "PROBLEM",
+    "value": "KOI DEEWAR NAHI"
+   },
+   "face": "thinking"
+  },
+  {
+   "label": "COMPARE",
+   "caption": "Taakat mein tornado sabse aage, haath ka pankha sabse peeche",
+   "voice": "ताक़त में टॉरनेडो सबसे आगे है, और हाथ का पंखा सबसे पीछे।",
+   "bars": [
+    {
+     "label": "Pankha",
+     "value": 15
+    },
+    {
+     "label": "Toofan",
+     "value": 60
+    },
+    {
+     "label": "Tornado",
+     "value": 95
+    }
+   ]
+  },
+  {
+   "label": "RESULT",
+   "emoji": "💥",
+   "fx": "sparks",
+   "caption": "Toh asli Rasengan abhi sirf anime mein hi possible hai",
+   "voice": "तो असली रासेंगन, अभी सिर्फ़ एनीमे में ही मुमकिन है।",
+   "arrow": {
+    "from": [
+     0.15,
+     0.85
+    ],
+    "to": [
+     0.45,
+     0.6
+    ],
+    "text": "impact"
+   },
+   "card": {
+    "title": "VERDICT",
+    "value": "ABHI NAHI"
+   },
+   "face": "laugh"
+  }
+ ]
+}

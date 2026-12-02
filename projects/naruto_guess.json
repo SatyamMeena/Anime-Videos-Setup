@@ -1,0 +1,164 @@
+{
+ "template": "clues",
+ "orientation": "vertical",
+ "output": "naruto_guess.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FF8C28",
+ "music_volume": 0.6,
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "guess_seconds": 2.5,
+ "final_seconds": 3,
+ "intro_screen": {
+  "line1": "3 CLUES MEIN",
+  "line2": "GUESS KARO!",
+  "line3": "Naruto character kaun?",
+  "rules": [
+   [
+    "🔍",
+    "Har round mein 3 clues"
+   ],
+   [
+    "🏆",
+    "Clue 1 pe guess = 3 points"
+   ],
+   [
+    "💬",
+    "Apna guess comment karo"
+   ]
+  ]
+ },
+ "guess_prompt": "Guess kiya? Comment karo!",
+ "final_prompt": "Final answer? Comment karo!",
+ "mystery_label": "KAUN HAI YE?",
+ "points_label": "Jaldi guess = zyada points",
+ "outro_screen": {
+  "title1": "TUMHARE",
+  "title2": "POINTS?",
+  "cta": "Apne points comment karo!",
+  "ranks": [
+   [
+    "0-4",
+    "Academy Student",
+    "📚"
+   ],
+   [
+    "5-8",
+    "Genin",
+    "🥉"
+   ],
+   [
+    "9-11",
+    "Chunin",
+    "🥈"
+   ],
+   [
+    "12-14",
+    "Jonin",
+    "🥇"
+   ],
+   [
+    "15",
+    "Hokage Level",
+    "👑"
+   ]
+  ]
+ },
+ "voice": {
+  "intro": "तीन क्लूज़ में नारुतो का कैरेक्टर गेस करो! जितनी जल्दी गेस करोगे, उतने ज़्यादा पॉइंट्स।",
+  "outro": "तो तुम्हारे कितने पॉइंट्स हुए? कमेंट में लिखो, और ऐसे और क्विज़ के लिए फ़ॉलो करो!"
+ },
+ "rounds": [
+  {
+   "answer": "ITACHI",
+   "emoji": "🌙",
+   "face": "surprised",
+   "clues": [
+    "Akatsuki ka member tha",
+    "Apne hi clan ko khatam kiya",
+    "Sasuke ka bada bhai"
+   ],
+   "voice_clues": [
+    "पहला क्लू। ये अकात्सुकी का मेंबर था।",
+    "दूसरा क्लू। इसने अपने ही क्लैन को ख़त्म किया।",
+    "तीसरा क्लू। ये सासुके का बड़ा भाई है।"
+   ],
+   "voice_answer": "जवाब है, इटाची उचिहा!",
+   "image": ""
+  },
+  {
+   "answer": "KAKASHI",
+   "emoji": "😷",
+   "face": "laugh",
+   "clues": [
+    "Hamesha mask pehenta hai",
+    "Ek aankh mein Sharingan",
+    "Team 7 ka sensei"
+   ],
+   "voice_clues": [
+    "पहला क्लू। ये हमेशा मास्क पहनता है।",
+    "दूसरा क्लू। इसकी एक आँख में शेयरिंगन है।",
+    "तीसरा क्लू। ये टीम सेवन का सेंसेई है।"
+   ],
+   "voice_answer": "जवाब है, काकाशी हताके!",
+   "image": ""
+  },
+  {
+   "answer": "GAARA",
+   "emoji": "🏜️",
+   "face": "smile",
+   "clues": [
+    "Ret (sand) se ladta hai",
+    "Iske andar Shukaku tha",
+    "Baad mein Kazekage bana"
+   ],
+   "voice_clues": [
+    "पहला क्लू। ये रेत से लड़ता है।",
+    "दूसरा क्लू। इसके अंदर शुकाकू था।",
+    "तीसरा क्लू। ये बाद में काज़ेकागे बना।"
+   ],
+   "voice_answer": "जवाब है, गारा!",
+   "image": ""
+  },
+  {
+   "answer": "JIRAIYA",
+   "emoji": "🐸",
+   "face": "surprised",
+   "clues": [
+    "Toad Sage ke naam se mashhoor",
+    "Naruto ka godfather",
+    "Pain ke haathon maara gaya"
+   ],
+   "voice_clues": [
+    "पहला क्लू। ये टोड सेज के नाम से मशहूर है।",
+    "दूसरा क्लू। ये नारुतो का गॉडफ़ादर है।",
+    "तीसरा क्लू। ये पेन के हाथों मारा गया।"
+   ],
+   "voice_answer": "जवाब है, जिरैया!",
+   "image": ""
+  },
+  {
+   "answer": "ROCK LEE",
+   "emoji": "🥋",
+   "face": "laugh",
+   "clues": [
+    "Ninjutsu use nahi kar sakta",
+    "Taijutsu ka master",
+    "Might Guy ka student"
+   ],
+   "voice_clues": [
+    "पहला क्लू। ये निंजुत्सु इस्तेमाल नहीं कर सकता।",
+    "दूसरा क्लू। ये ताइजुत्सु का मास्टर है।",
+    "तीसरा क्लू। ये माइट गाय का स्टूडेंट है।"
+   ],
+   "voice_answer": "जवाब है, रॉक ली!",
+   "image": ""
+  }
+ ]
+}

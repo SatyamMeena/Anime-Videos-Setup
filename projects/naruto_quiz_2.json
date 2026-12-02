@@ -1,0 +1,304 @@
+{
+ "template": "quiz",
+ "output": "naruto_quiz_2.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FF8C28",
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "intro_screen": {
+  "line1": "KYA TUM",
+  "line2": "ASLI SHINOBI HO?",
+  "line3": "10/10 karke dikhao!",
+  "emoji": "🥷",
+  "rules": [
+   [
+    "📝",
+    "Apna score gino"
+   ],
+   [
+    "⏱️",
+    "Har sawaal pe 3 second"
+   ],
+   [
+    "👑",
+    "End mein milega Ninja Rank"
+   ]
+  ]
+ },
+ "level_colors": {
+  "GENIN": "#46AAFF",
+  "CHUNIN": "#2EBF71",
+  "JONIN": "#FF8C28",
+  "KAGE": "#E24848"
+ },
+ "level_subtitles": {
+  "GENIN": "Warm-up round",
+  "CHUNIN": "Ab thoda mushkil...",
+  "JONIN": "Sirf true fans!",
+  "KAGE": "Kage level - best of luck!"
+ },
+ "countdown_seconds": 3,
+ "comment_prompt": "Comment karo: A, B, C ya D?",
+ "half_after": 0,
+ "outro_screen": {
+  "title1": "TUMHARA",
+  "title2": "NINJA RANK",
+  "cta": "Apna score comment karo!",
+  "ranks": [
+   [
+    "0-3",
+    "Academy Student",
+    "📚"
+   ],
+   [
+    "4-5",
+    "Genin",
+    "🥉"
+   ],
+   [
+    "6-7",
+    "Chunin",
+    "🥈"
+   ],
+   [
+    "8-9",
+    "Jonin",
+    "🥇"
+   ],
+   [
+    "10",
+    "Hokage Level",
+    "👑"
+   ]
+  ]
+ },
+ "voice": {
+  "intro": "क्या तुम असली शिनोबी हो? दस सवाल, हर सवाल पे सिर्फ़ तीन सेकंड! अपना स्कोर गिनते रहो, आख़िर में मिलेगा तुम्हारा निंजा रैंक!",
+  "outro": "तो तुम्हारा स्कोर कितना आया? कमेंट में अपना निंजा रैंक लिखो, और अगले क्विज़ के लिए फ़ॉलो करो!"
+ },
+ "questions": [
+  {
+   "level": "GENIN",
+   "q": "Naruto ka favourite khana kya hai?",
+   "options": [
+    "Sushi",
+    "Ichiraku Ramen",
+    "Dango",
+    "Onigiri"
+   ],
+   "answer": 1,
+   "voice_q": "पहला सवाल, जेनिन लेवल। नारुतो का फ़ेवरेट खाना क्या है?",
+   "voice_a": "सही जवाब, इचिराकू रामेन!",
+   "sticker": "🍜",
+   "react": "Ye toh sabko pata hai!",
+   "face": "laugh",
+   "anime_image": "character: Naruto Uzumaki",
+   "answer_image_prompt": "a big bowl of ramen, naruto fishcake swirl slices, chashu pork, boiled egg, green onions, steam, on a wooden counter of a small ramen stand, warm light, delicious, close-up, no humans",
+   "image_size": "512x768"
+  },
+  {
+   "level": "GENIN",
+   "q": "Team 7 ke sensei kaun the?",
+   "options": [
+    "Iruka",
+    "Jiraiya",
+    "Kakashi",
+    "Asuma"
+   ],
+   "answer": 2,
+   "voice_q": "दूसरा सवाल। टीम सेवन के सेंसेई कौन थे?",
+   "voice_a": "सही जवाब, काकाशी सेंसेई!",
+   "sticker": "📖",
+   "react": "Copy Ninja!",
+   "face": "smile",
+   "anime_image": "character: Sasuke Uchiha",
+   "answer_anime_image": "character: Kakashi Hatake"
+  },
+  {
+   "level": "GENIN",
+   "q": "Naruto ke andar kaun sa Tailed Beast hai?",
+   "options": [
+    "Kurama",
+    "Shukaku",
+    "Gyuki",
+    "Matatabi"
+   ],
+   "answer": 0,
+   "voice_q": "तीसरा सवाल। नारुतो के अंदर कौन सा टेल्ड बीस्ट है?",
+   "voice_a": "सही जवाब, कुरामा, यानी नाइन टेल्स!",
+   "sticker": "🦊",
+   "react": "Nine-Tails!",
+   "face": "surprised",
+   "anime_image": "character: Naruto Uzumaki",
+   "answer_anime_image": "character: Kurama"
+  },
+  {
+   "level": "CHUNIN",
+   "q": "Rock Lee ka sensei kaun hai?",
+   "options": [
+    "Kakashi",
+    "Asuma",
+    "Kurenai",
+    "Might Guy"
+   ],
+   "answer": 3,
+   "voice_q": "चौथा सवाल, अब चूनिन लेवल। रॉक ली का सेंसेई कौन है?",
+   "voice_a": "सही जवाब, माइट गाय!",
+   "sticker": "💪",
+   "react": "Power of youth!",
+   "face": "laugh",
+   "anime_image": "character: Rock Lee",
+   "answer_anime_image": "character: Might Guy"
+  },
+  {
+   "level": "CHUNIN",
+   "q": "Chunin Exam ke finals mein Naruto ne kisko haraya?",
+   "options": [
+    "Gaara",
+    "Kiba",
+    "Neji",
+    "Shino"
+   ],
+   "answer": 2,
+   "voice_q": "पाँचवाँ सवाल। चूनिन एग्ज़ाम के फ़ाइनल में नारुतो ने किसको हराया?",
+   "voice_a": "सही जवाब, नेजी ह्यूगा!",
+   "sticker": "👊",
+   "react": "Kismat badal di!",
+   "face": "surprised",
+   "anime_image": "character: Naruto Uzumaki",
+   "answer_anime_image": "character: Neji Hyuuga"
+  },
+  {
+   "level": "CHUNIN",
+   "q": "Hinata kis clan se hai?",
+   "options": [
+    "Hyuga",
+    "Uchiha",
+    "Nara",
+    "Aburame"
+   ],
+   "answer": 0,
+   "voice_q": "छठा सवाल। हिनाता किस क्लैन से है?",
+   "voice_a": "सही जवाब, ह्यूगा क्लैन!",
+   "sticker": "👁️",
+   "react": "Byakugan!",
+   "face": "smile",
+   "anime_image": "character: Hinata Hyuuga",
+   "answer_anime_image": "character: Hiashi Hyuuga"
+  },
+  {
+   "level": "JONIN",
+   "q": "Kakashi ke pita ka naam kya tha?",
+   "options": [
+    "Minato",
+    "Hiruzen",
+    "Dan",
+    "Sakumo"
+   ],
+   "answer": 3,
+   "voice_q": "सातवाँ सवाल, जोनिन लेवल। काकाशी के पिता का नाम क्या था?",
+   "voice_a": "सही जवाब, साकुमो हाताके, जिन्हें व्हाइट फ़ैंग कहते थे!",
+   "sticker": "🐺",
+   "react": "White Fang!",
+   "face": "thinking",
+   "anime_image": "character: Kakashi Hatake",
+   "answer_anime_image": "character: Sakumo Hatake"
+  },
+  {
+   "level": "JONIN",
+   "q": "Minato ka famous nickname kya tha?",
+   "options": [
+    "White Fang",
+    "Yellow Flash",
+    "Copy Ninja",
+    "Green Beast"
+   ],
+   "answer": 1,
+   "voice_q": "आठवाँ सवाल। मिनातो का फ़ेमस निकनेम क्या था?",
+   "voice_a": "सही जवाब, येलो फ़्लैश!",
+   "sticker": "⚡",
+   "react": "Sabse fast!",
+   "face": "surprised",
+   "anime_image": "character: Minato Namikaze",
+   "answer_image": "D:\\Learning\\YT\\Artifacts\\Pics\\yellowflash.webp"
+  },
+  {
+   "level": "KAGE",
+   "q": "Kisame ki talwar ka naam kya tha?",
+   "options": [
+    "Kubikiribocho",
+    "Kiba",
+    "Samehada",
+    "Nuibari"
+   ],
+   "answer": 2,
+   "voice_q": "नौवाँ सवाल, अब केज लेवल। किसामे की तलवार का नाम क्या था?",
+   "voice_a": "सही जवाब, सामेहादा!",
+   "sticker": "🦈",
+   "react": "Chakra kha jaati hai!",
+   "face": "thinking",
+   "anime_image": "character: Kisame Hoshigaki",
+   "answer_image": "D:\\Learning\\YT\\Artifacts\\Pics\\samehada.jpg"
+  },
+  {
+   "level": "KAGE",
+   "q": "Pain ke kitne bodies the?",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 3,
+   "voice_q": "आख़िरी सवाल! पेन के कितने बॉडीज़ थे?",
+   "voice_a": "सही जवाब, छह! सिक्स पाथ्स ऑफ़ पेन!",
+   "sticker": "🌀",
+   "react": "Six Paths!",
+   "face": "surprised",
+   "answer_anime_image": "character: Pain",
+   "image": "D:\\Learning\\YT\\Artifacts\\Pics\\nagato.webp"
+  }
+ ],
+ "music": "upbeat",
+ "music_volume": 1.0,
+ "thumbnail": {
+  "top": "99% FANS",
+  "main": "FAIL HO GAYE!",
+  "bottom": "TUM BACH PAOGE?",
+  "big": "10/10?",
+  "big_emojis": [
+   "😱",
+   "🔥"
+  ],
+  "face": "surprised",
+  "cta": "TRY KARO!",
+  "accent": "#E24848",
+  "cards": [
+   "character: Naruto Uzumaki",
+   "character: Kakashi Hatake",
+   "character: Pain",
+   "character: Kurama"
+  ]
+ },
+ "youtube": {
+  "title": "Naruto Quiz: Kya tum asli Shinobi ho? 10/10 karke dikhao! 🥷",
+  "tags": [
+   "naruto",
+   "naruto quiz",
+   "anime quiz",
+   "naruto hindi",
+   "kakashi",
+   "minato",
+   "anime hindi",
+   "quiz hindi"
+  ]
+ },
+ "pace": "fast",
+ "anime_series": "Naruto"
+}

@@ -1,0 +1,2 @@
+Oswald, Lexend and Noto Color Emoji are free fonts under the SIL Open Font License 1.1 (https://openfontlicense.org).
+They are bundled here so videos look the same on every computer.

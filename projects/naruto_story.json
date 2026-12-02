@@ -1,0 +1,116 @@
+{
+ "template": "story",
+ "orientation": "vertical",
+ "output": "naruto_story.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FF8C28",
+ "music_volume": 0.5,
+ "motion": "parallax",
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "forge": {
+  "character": "1boy, teenage ninja, spiky blonde hair, blue eyes, three whisker marks on each cheek, orange jacket with black shoulders, blue headband with metal plate on forehead, face visible",
+  "negative": "(worst quality, low quality:1.4), bad anatomy, bad hands, extra fingers, blurry, watermark, text, signature, mask, face mask, mouth mask, covered mouth, hood, hoodie"
+ },
+ "chapter_word": "CHAPTER",
+ "intro_screen": {
+  "emoji": "🍥",
+  "line1": "GAON KA OUTCAST",
+  "title": "Naruto ki poori kahani",
+  "sub": "Akele bachche se Hokage tak"
+ },
+ "outro_screen": {
+  "title": "Naruto ka sabse emotional moment kaunsa tha?",
+  "cta": "Comment karo!"
+ },
+ "voice": {
+  "intro": "एक बच्चा, जिससे पूरा गाँव नफ़रत करता था, वही एक दिन होकागे बना। ये है नारुतो की पूरी कहानी।",
+  "outro": "अब तुम बताओ, नारुतो का सबसे इमोशनल मोमेंट कौन सा था? कमेंट में लिखो!"
+ },
+ "scenes": [
+  {
+   "chapter": "Ek akela bachcha",
+   "emoji": "🦊",
+   "caption": "Naruto ke paida hote hi Nine-Tails ne Konoha par hamla kar diya",
+   "voice": "नारुतो के पैदा होते ही, नाइन टेल्स ने कोनोहा पर हमला कर दिया।",
+   "image_prompt": "giant fox monster with orange fur and nine long tails, attacking a japanese ninja village at night, fire, destruction, glowing red eyes, epic, wide shot, no humans",
+   "motion": "pull"
+  },
+  {
+   "emoji": "👶",
+   "caption": "Fourth Hokage ne apni jaan dekar Nine-Tails ko baby Naruto ke andar seal kar diya",
+   "voice": "फ़ोर्थ होकागे ने अपनी जान देकर, नाइन टेल्स को बेबी नारुतो के अंदर सील कर दिया।",
+   "image_prompt": "man with spiky blonde hair, white cloak with red flame pattern, holding a newborn baby, glowing seal symbols, night, emotional, close-up",
+   "face": "sad"
+  },
+  {
+   "emoji": "💔",
+   "caption": "Gaon wale us se darte the, aur Naruto bachpan mein bilkul akela tha",
+   "voice": "गाँव वाले उससे डरते थे, और नारुतो बचपन में बिल्कुल अकेला था।",
+   "image_prompt": "little boy, spiky blonde hair, whisker marks on cheeks, sitting alone on a wooden swing, other children far away, sunset, lonely, sad",
+   "face": "sad"
+  },
+  {
+   "emoji": "🍜",
+   "caption": "Iruka sensei pehle insaan the jinhone Naruto ko sach mein samjha",
+   "voice": "इरुका सेंसेई पहले इंसान थे, जिन्होंने नारुतो को सच में समझा।",
+   "image_prompt": "adult man teacher with brown ponytail and a scar across his nose, green ninja vest, sitting next to a little boy with spiky blonde hair and whisker marks, both eating ramen at a ramen stand counter, warm light, smiling, 1man, 1boy",
+   "face": "smile"
+  },
+  {
+   "chapter": "Team 7",
+   "emoji": "🍃",
+   "caption": "Phir bani Team 7: Naruto, Sasuke, Sakura aur Kakashi sensei",
+   "voice": "फिर बनी टीम सेवन, नारुतो, सासुके, साकुरा और काकाशी सेंसेई।",
+   "image_prompt": "three young teenagers standing together, smiling, blonde boy in orange jacket, black-haired boy in dark blue shirt, pink-haired girl in red dress, tall silver-haired adult teacher behind them, green forest, sunny day, group shot, faces visible",
+   "image_negative": "(mask:1.6), (face mask:1.6), (mouth mask:1.6), (covered mouth:1.5), (covered face:1.4), ninja mask"
+  },
+  {
+   "emoji": "🌙",
+   "caption": "Sasuke gaon chhod kar Orochimaru ke paas chala gaya, aur Naruto ne use wapas laane ki kasam khayi",
+   "voice": "सासुके गाँव छोड़कर ओरोचिमारू के पास चला गया, और नारुतो ने उसे वापस लाने की कसम खाई।",
+   "image_prompt": "1boy, teenage boy, spiky blonde hair, blue eyes, three whisker marks on each cheek, orange jacket with black shoulders, blue headband with metal plate on forehead, (face visible:1.3), mouth visible, determined expression, shouting, clenched fist, rain, night, black-haired boy walking away in the distance, dramatic",
+   "face": "angry",
+   "image_negative": "(mask:1.6), (face mask:1.6), (mouth mask:1.6), (covered mouth:1.5), (covered face:1.4), ninja mask"
+  },
+  {
+   "chapter": "Dard aur jeet",
+   "emoji": "🌀",
+   "caption": "Jiraiya ne Naruto ko Rasengan sikhaya, par Pain se ladte hue Jiraiya ki maut ho gayi",
+   "voice": "जिरैया ने नारुतो को रासेंगन सिखाया, पर पेन से लड़ते हुए जिरैया की मौत हो गई।",
+   "image_prompt": "old man with long spiky white hair and red vest, teaching {character}, glowing blue spinning energy sphere in the boy's hand, training field, sunset",
+   "face": "sad"
+  },
+  {
+   "emoji": "💥",
+   "caption": "Pain ne Konoha tabaah kar diya, par Naruto ne use haraya aur poore gaon ka hero ban gaya",
+   "voice": "पेन ने कोनोहा तबाह कर दिया, पर नारुतो ने उसे हराया, और पूरे गाँव का हीरो बन गया।",
+   "image_prompt": "{character}, standing heroically in a giant crater, destroyed village ruins, dust, orange cloak with black flame pattern, villagers cheering in the distance, epic",
+   "face": "surprised"
+  },
+  {
+   "chapter": "Hokage",
+   "emoji": "🔥",
+   "caption": "War mein Naruto ne Kurama se dosti ki, aur Sasuke ke saath milkar Kaguya ko seal kiya",
+   "voice": "वॉर में नारुतो ने कुरामा से दोस्ती की, और सासुके के साथ मिलकर कागुया को सील किया।",
+   "image_prompt": "1boy, solo, teenage boy, spiky blonde hair, blue eyes, three whisker marks on each cheek, orange jacket with black shoulders, (face visible:1.3), fighting stance, golden flame aura around his whole body, giant orange nine-tailed fox made of golden flames towering behind him, battlefield, explosions, epic, dynamic angle",
+   "motion": "push",
+   "image_negative": "(mask:1.6), (face mask:1.6), (mouth mask:1.6), (covered mouth:1.5), (covered face:1.4), ninja mask, animal ears, fox ears, 1girl, multiple girls, kiss",
+   "image_seed": 7
+  },
+  {
+   "emoji": "🏆",
+   "caption": "Aur aakhir mein, jis gaon ne use thukraya tha, Naruto usi ka Seventh Hokage bana",
+   "voice": "और आख़िर में, जिस गाँव ने उसे ठुकराया था, नारुतो उसी का सेवेंथ होकागे बना।",
+   "image_prompt": "young man, spiky blonde hair, whisker marks on cheeks, white cloak with red flames at the hem, standing on a rooftop overlooking a peaceful japanese village at sunset, proud smile, wide shot",
+   "face": "laugh",
+   "motion": "rise"
+  }
+ ]
+}

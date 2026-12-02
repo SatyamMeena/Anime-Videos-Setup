@@ -1,0 +1,80 @@
+{
+ "template": "story",
+ "orientation": "horizontal",
+ "output": "itachi_story.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#E24848",
+ "music_volume": 0.5,
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "chapter_word": "CHAPTER",
+ "intro_screen": {
+  "emoji": "🌙",
+  "line1": "VILLAIN YA HERO?",
+  "title": "Itachi ki asli kahani",
+  "sub": "Poora sach, ek video mein"
+ },
+ "outro_screen": {
+  "title": "Ab batao: Itachi hero tha ya villain?",
+  "cta": "Comment karo!"
+ },
+ "voice": {
+  "intro": "इटाची, विलेन या हीरो? आज जानते हैं उसकी असली कहानी।",
+  "outro": "अब तुम बताओ, इटाची हीरो था या विलेन? कमेंट में लिखो!"
+ },
+ "scenes": [
+  {
+   "chapter": "Konoha ka sabse bada raaz",
+   "emoji": "🌙",
+   "caption": "Sab Itachi Uchiha ko ek villain samajhte the",
+   "voice": "सब इटाची उचिहा को एक विलेन समझते थे।",
+   "image": ""
+  },
+  {
+   "emoji": "🔥",
+   "caption": "Uchiha clan Konoha ke khilaf coup plan kar raha tha",
+   "voice": "उचिहा क्लैन कोनोहा के ख़िलाफ़ तख़्तापलट की तैयारी कर रहा था।",
+   "image": ""
+  },
+  {
+   "emoji": "💔",
+   "caption": "Gaon bachane ke liye Itachi ko apna hi clan khatam karne ka order mila",
+   "voice": "गाँव को बचाने के लिए, इटाची को अपना ही क्लैन ख़त्म करने का ऑर्डर मिला।",
+   "face": "sad",
+   "image": ""
+  },
+  {
+   "emoji": "🧒",
+   "caption": "Usne sirf apne chhote bhai Sasuke ko zinda chhoda",
+   "voice": "उसने सिर्फ़ अपने छोटे भाई सासुके को ज़िंदा छोड़ा।",
+   "image": ""
+  },
+  {
+   "chapter": "Akatsuki ka jasoos",
+   "emoji": "🕵️",
+   "caption": "Phir Akatsuki join kiya, par Konoha ki raksha ke liye jasoosi karta raha",
+   "voice": "फिर उसने अकात्सुकी जॉइन किया, पर कोनोहा की रक्षा के लिए जासूसी करता रहा।",
+   "face": "thinking",
+   "image": ""
+  },
+  {
+   "emoji": "⚔️",
+   "caption": "Beemari ke bawajood usne Sasuke se aakhri ladai ladi",
+   "voice": "बीमारी के बावजूद, उसने सासुके से आख़िरी लड़ाई लड़ी।",
+   "image": ""
+  },
+  {
+   "emoji": "😢",
+   "caption": "Uski maut ke baad Sasuke ko poora sach pata chala",
+   "voice": "उसकी मौत के बाद, सासुके को पूरा सच पता चला।",
+   "face": "surprised",
+   "image": ""
+  }
+ ]
+}

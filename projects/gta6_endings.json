@@ -1,0 +1,221 @@
+{
+ "template": "ranking",
+ "output": "gta6_endings.mp4",
+ "handle": "@shxnanimexmusic4736",
+ "accent": "#FF468C",
+ "music_volume": 1.0,
+ "voice_settings": {
+  "url": "http://127.0.0.1:7860",
+  "endpoint": "generate",
+  "language": "hi",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "reference": "assets/voice/satyam_hi_1.wav"
+ },
+ "intro_screen": {
+  "title": "GTA 6",
+  "sub": "KI 8 BADI ENDINGS",
+  "hook": "Sirf 1 hai HAPPY!",
+  "hook_emoji": "😱"
+ },
+ "spoiler": true,
+ "spoiler_line1": "Game khatam nahi kiya?",
+ "spoiler_line2": "Yahin ruk jao!",
+ "steps": {
+  "header": "SAB KUCH IN 3 FAISLON PE",
+  "nodes": [
+   [
+    "🚚",
+    "TRUCK"
+   ],
+   [
+    "🌉",
+    "BRIDGE"
+   ],
+   [
+    "🗼",
+    "TOWER"
+   ]
+  ]
+ },
+ "item_label": "ENDING",
+ "chips_label": "KAISE MILEGA?",
+ "meter": true,
+ "outro_screen": {
+  "title1": "TUMHE KAUNSI",
+  "title2": "ENDING MILI?",
+  "cta": "Comment karo number!"
+ },
+ "voice": {
+  "intro": "जीटीए सिक्स की आठ सबसे बड़ी एंडिंग्स, और इनमें से सिर्फ़ एक ही हैप्पी है!",
+  "spoiler": "स्पॉइलर अलर्ट! अगर गेम ख़त्म नहीं किया, तो यहीं रुक जाओ।",
+  "steps": "पूरी कहानी तीन जगह के फ़ैसलों पर टिकी है। ट्रक, ब्रिज, और टावर।",
+  "outro": "तुम्हें कौन सी एंडिंग मिली? कमेंट में उसका नंबर लिखो, और ऐसे और वीडियो के लिए फ़ॉलो करो!"
+ },
+ "items": [
+  {
+   "rank": 8,
+   "title": "THE SWAMP",
+   "tag": "NEVER FOUND",
+   "mood": 0.1,
+   "chips": [
+    [
+     "TRUCK",
+     "Deal le lo"
+    ]
+   ],
+   "story": "Jason aur Lucia daldal mein gayab",
+   "face": "sad",
+   "emoji": "🐊",
+   "image": "gta6_images/ending8.png",
+   "voice": "आठवें नंबर पर, द स्वैम्प। ट्रक पर करप्ट कॉप की डील ले ली, तो जेसन और लूसिया दलदल में ग़ायब हो जाते हैं।"
+  },
+  {
+   "rank": 7,
+   "title": "NO SURRENDER",
+   "tag": "BOTH GONE",
+   "mood": 0.05,
+   "chips": [
+    [
+     "BRIDGE",
+     "Surrender mat karo"
+    ]
+   ],
+   "story": "Police roadblock todne ki koshish",
+   "face": "surprised",
+   "emoji": "🚓",
+   "image": "gta6_images/ending7.png",
+   "voice": "सातवाँ, नो सरेंडर। ब्रिज पर सरेंडर नहीं किया, तो जेसन पुलिस रोडब्लॉक तोड़ने जाता है, और दोनों ख़त्म।"
+  },
+  {
+   "rank": 6,
+   "title": "FAILED ESCAPE",
+   "tag": "NO WAY OUT",
+   "mood": 0.1,
+   "chips": [
+    [
+     "BRIDGE",
+     "Tair ke bhaago"
+    ],
+    [
+     "STYLE",
+     "Ruthless play"
+    ]
+   ],
+   "story": "Bhaagne ka koi raasta nahi bachta",
+   "face": "sad",
+   "emoji": "🚁",
+   "image": "gta6_images/ending6.png",
+   "voice": "छठा, फ़ेल्ड एस्केप। ब्रिज से तैरकर भागो, पर पूरे गेम में रूथलेस खेले हो, तो कोई रास्ता नहीं बचता।"
+  },
+  {
+   "rank": 5,
+   "title": "DEFEND JASON",
+   "tag": "LAST STAND",
+   "mood": 0.25,
+   "chips": [
+    [
+     "RISHTA",
+     "Breakup"
+    ],
+    [
+     "TOWER",
+     "Ladai karo"
+    ]
+   ],
+   "story": "Aakhri ladai, sab kuch daav par",
+   "face": "angry",
+   "emoji": "🔥",
+   "image": "gta6_images/ending5.png",
+   "voice": "पाँचवाँ, डिफ़ेंड जेसन। रिश्ता टूट चुका है, और टावर पर लड़ाई चुनी, तो ये आख़िरी लड़ाई बन जाती है।"
+  },
+  {
+   "rank": 4,
+   "title": "THE SACRIFICE",
+   "tag": "LUCIA ALONE",
+   "mood": 0.3,
+   "chips": [
+    [
+     "TOWER",
+     "Haath upar"
+    ]
+   ],
+   "story": "Jason khud ko qurbaan kar deta hai",
+   "face": "sad",
+   "emoji": "💔",
+   "image": "gta6_images/ending4.png",
+   "voice": "चौथा, द सैक्रिफ़ाइस। टावर पर हाथ ऊपर किए, तो जेसन ख़ुद को क़ुर्बान कर देता है, और लूसिया अकेली रह जाती है।"
+  },
+  {
+   "rank": 3,
+   "title": "JASON TAKES THE FALL",
+   "tag": "PRISON",
+   "mood": 0.45,
+   "chips": [
+    [
+     "BRIDGE",
+     "Tair ke bhaago"
+    ],
+    [
+     "RISHTA",
+     "Couple"
+    ]
+   ],
+   "story": "Lucia bach jaati hai, Jason jail",
+   "face": "thinking",
+   "emoji": "⛓️",
+   "image": "gta6_images/ending3.png",
+   "voice": "तीसरा, जेसन टेक्स द फ़ॉल। ब्रिज से तैरकर भागो और दोनों कपल हों, तो लूसिया बच जाती है, पर जेसन जेल जाता है।"
+  },
+  {
+   "rank": 2,
+   "title": "THE SECRET ONE",
+   "tag": "SECRET",
+   "mood": 0.7,
+   "chips": [
+    [
+     "TRUCK",
+     "Deal le lo"
+    ],
+    [
+     "RISHTA",
+     "Breakup"
+    ],
+    [
+     "RECORD",
+     "Clean"
+    ]
+   ],
+   "story": "Chhupi hui ending: cash ka bag",
+   "face": "surprised",
+   "emoji": "💰",
+   "image": "gta6_images/ending2.png",
+   "voice": "दूसरा, सीक्रेट एंडिंग! ट्रक पर डील, रिश्ता टूटा हुआ, और क्लीन रिकॉर्ड, तो खुलता है कैश से भरा बैग!"
+  },
+  {
+   "rank": 1,
+   "title": "TWO YEARS LATER",
+   "tag": "HAPPY ENDING",
+   "mood": 1.0,
+   "chips": [
+    [
+     "RISHTA",
+     "Couple"
+    ],
+    [
+     "RECORD",
+     "Clean"
+    ],
+    [
+     "SAVINGS",
+     "$2,000,000"
+    ]
+   ],
+   "story": "Azaadi, aur poori family saath",
+   "face": "laugh",
+   "emoji": "👑",
+   "image": "gta6_images/ending1.png",
+   "voice": "और नंबर एक, टू इयर्स लेटर। कपल, क्लीन रिकॉर्ड, और बीस लाख डॉलर की बचत, तो मिलती है आज़ादी और पूरी फ़ैमिली साथ!"
+  }
+ ]
+}

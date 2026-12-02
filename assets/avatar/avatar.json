@@ -1,0 +1,24 @@
+{
+  "_help": "Coordinates are pixels in front.png / sheet.png. Change these only if you swap in a new avatar picture.",
+  "front_image": "front.png",
+  "crop_box": [478, 158, 1000, 790],
+  "mouth_center": [750.0, 434.0],
+  "mouth_angle_deg": 3.5,
+  "mouth_half_width": 31.0,
+  "mouth_max_open": 11.0,
+  "mouth_region": [700, 405, 800, 500],
+  "eye_region": [660, 330, 840, 370],
+  "neck": [743, 543],
+  "neck_blend": 70,
+  "eyes": {
+    "L": {"up": [[679, 349], [690, 343], [705, 340], [720, 342], [731, 350]],
+          "lo": [[731, 353], [718, 356], [705, 357], [692, 355], [679, 351]]},
+    "R": {"up": [[773, 353], [785, 347], [800, 345], [813, 347], [823, 355]],
+          "lo": [[823, 358], [812, 360], [800, 361], [787, 359], [773, 356]]}
+  },
+  "sheet_image": "sheet.png",
+  "faces": {
+    "neutral": [105, 845], "smile": [285, 845], "angry": [468, 845], "surprised": [645, 845],
+    "sad": [812, 845], "laugh": [985, 840], "thinking": [1160, 845]
+  }
+}
